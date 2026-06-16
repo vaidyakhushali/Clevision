@@ -1,0 +1,9 @@
+1)speed = distance/time
+        = 60*60/ 45
+        = 100 km/hr
+2)CostPrice = SellingPice + Discount
+            = 450 + 0.1
+            = 450.1
+3)2,6,12,20,30,42
+4) flower=gmpxfs
+5) 32
